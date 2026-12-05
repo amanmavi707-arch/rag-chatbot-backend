@@ -1,43 +1,63 @@
-RAG News Chatbot - Backend
 
-A Node.js backend service that powers a news chatbot using RAG (Retrieval-Augmented Generation) with Socket.io, Gemini AI, and Jina Embeddings.
+# RAG Chatbot – Backend
 
-Tech Stack:
-- Node.js 18.x - Server runtime
-- Express.js - Web framework  
-- Socket.io - Real-time communication
-- Jina AI - Text embeddings
-- Google Gemini - AI responses
-- RSS Parser - News ingestion
+A backend application for a Retrieval-Augmented Generation (RAG) chatbot, built with Node.js and Express.js. It supports real-time communication using Socket.IO.
 
-Quick Setup:
-1. Clone & Install
-git clone https://github.com/yourusername/rag-chatbot-backend.git
-cd rag-chatbot-backend
-npm install
+## Features
 
-2. Environment Variables - Create .env file:
-JINA_API_KEY=your_jina_api_key
-GEMINI_API_KEY=your_gemini_api_key
-FRONTEND_URL=http://localhost:3000
-PORT=8000
+- REST API using Express.js
+- Real-time communication with Socket.IO
+- Cross-Origin Resource Sharing (CORS) support
+- Environment variable management using dotenv
+- Unique ID generation using UUID
 
-3. Run:
-npm start
+## Tech Stack
 
-API:
-- GET / - Health check
-- Socket.io events: create-session, send-message, reset-session
+- Node.js
+- Express.js
+- Socket.IO
+- CORS
+- UUID
+- dotenv
 
-Deploy to Render:
-1. Connect GitHub repo to Render.com
-2. Set environment variables in Render dashboard
-3. Deploy with: Build: npm install, Start: npm start
+## Installation
 
-Features:
-- Fetches news from RSS feeds
-- Creates embeddings using Jina AI
-- Semantic search for relevant articles
-- AI responses with Gemini
-- Real-time chat with Socket.io
-- Session management
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/amanmavi707-arch/rag-chatbot-backend.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd rag-chatbot-backend
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Configure your environment variables in a `.env` file according to the application requirements.
+
+5. Start the server using the project's configured start command.
+
+## Project Structure
+
+```text
+rag-chatbot-backend/
+├── package.json
+├── package-lock.json
+├── .env
+└── server files
+```
+
+## Author
+
+Aman Kumar
+
+GitHub: https://github.com/amanmavi707-arch
+
+---
